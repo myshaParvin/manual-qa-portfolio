@@ -1,28 +1,27 @@
 # Manual QA Portfolio
 
-A small public portfolio of anonymized manual QA work samples. It demonstrates test planning, functional and regression test design, end-to-end thinking, boundary and negative testing, and clear defect reporting.
+A portfolio of manual QA work samples and selected project scenarios. It shows test planning, smoke and end-to-end coverage, functional and regression test design, negative and boundary checks, and clear defect reporting.
 
-## Contents
+## Selected project work
 
-- `test-plans/` — a concise test plan and risk-based approach.
-- `test-cases/` — representative manual test scenarios with preconditions, steps, and expected results.
-- `bug-reports/` — a sample defect report format.
+The project names below are included at my direction. The case descriptions are paraphrased from my test-case sheets; they are not copied source documents.
 
-## About these samples
+| Project | Representative testing work |
+| --- | --- |
+| Brookfield Universal Funds | Production smoke checks for login, dashboard navigation, subscription onboarding, document upload, and conditional form sections |
+| Penn Mutual | CSIO Guaranteed Issue plan setup, data intake, and insured enrollment flow |
+| Prosperity Life Income Calculator | Calculation PDF content, column labels and values, layout, and product-specific footer checks |
+| Farm Family Call Center Portal | Agent sign-in validation, call intake, caller verification, and mute, hold, and transfer controls |
 
-The examples are rewritten and generalized for this portfolio. They are not original client documents or execution records. Names, URLs, environments, business identifiers, customer data, screenshots, and other proprietary details are omitted; all sample values are fictional. The files in this repository are illustrative examples and are not presented as tests executed against a public production system.
+See [selected project case examples](test-cases/selected-project-examples.md) for representative scenarios.
 
-My hands-on QA work has included manual testing of web-based business applications, sprint features, smoke and end-to-end flows, and reporting or calculation workflows. I use exploratory testing alongside structured test cases and document outcomes so that another person can reproduce the issue.
+## Repository contents
 
-## How I approach testing
+- `test-cases/selected-project-examples.md` — selected real scenarios, rewritten for readability and redacted.
+- `test-cases/representative-manual-test-cases.md` — generic examples demonstrating a consistent test-case format.
+- `test-plans/sample-test-plan.md` — a concise risk-based test-planning example.
+- `bug-reports/sample-bug-report.md` — a fictional defect report showing clear reproduction steps and impact.
 
-1. Clarify the user goal and acceptance criteria.
-2. Identify key paths, risks, negative cases, and boundary conditions.
-3. Prepare safe, representative test data.
-4. Record steps and observable expected results.
-5. Capture actual behavior and reproducible evidence when executing tests.
-6. Report defects with impact, environment, and reproduction steps.
+## Privacy and accuracy
 
-## Note
-
-These samples are intentionally concise. In a real project, test scope, data, environment, execution status, and evidence are maintained according to the project's confidentiality and documentation rules.
+The source workbooks, original test IDs, internal URLs, credentials, employee names, customer or participant data, real test values, screenshots, and execution records are not included. Case descriptions are rewritten and use safe, generic data. The project scenarios reflect work in the source test sheets, but this repository is not a full execution history and does not claim that every displayed scenario passed.
