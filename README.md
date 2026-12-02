@@ -4,7 +4,7 @@ A portfolio of manual QA work samples and selected project scenarios. It shows t
 
 ## Selected project work
 
-The project names below are included at my direction. The case descriptions are paraphrased from my test-case sheets; they are not copied source documents.
+Project names are shared with permission. Case descriptions are paraphrased from my test-case sheets; they are not copied source documents.
 
 | Project | Representative testing work |
 | --- | --- |
